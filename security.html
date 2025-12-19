@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Security - YourBank</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation  -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top rounded-pill">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="./assets/bank_app_logo.svg"
+            alt="YourBank"
+            class="logo-img"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="careers.html">Careers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="security.html">Security</a>
+            </li>
+          </ul>
+          <div class="d-flex gap-3">
+            <a href="signup.html" class="btn btn-outline-light">Sign Up</a>
+            <a href="login.html" class="btn btn-outline-light">Login</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section  -->
+    <section class="security-hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h1 class="hero-title">
+              Your Security is Our <span class="text-accent">Top Priority</span>
+            </h1>
+            <p class="hero-description">
+              At YourBank, we understand the importance of keeping your
+              financial information secure. We employ robust security measures
+              and advanced technologies to protect your personal and financial
+              data. Rest assured that when you bank with us, your security is
+              our utmost priority.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image-wrapper">
+              <img
+                src="./assets/security_hero_img.png"
+                alt="Security"
+                class="img-fluid"
+              />
+              <div class="decorative-dots"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Protect You Section  -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="section-title mb-4">
+          How We <span class="text-accent">Protect You</span>
+        </h2>
+        <p class="section-description mb-5">
+          At YourBank, we prioritize the security and confidentiality of your
+          financial information. Our state-of-the-art encryption technology and
+          stringent data protection measures ensure your assets and transactions
+          are safeguarded at all times
+        </p>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="currentColor"
+                >
+                  <rect x="8" y="8" width="8" height="8" fill="currentColor" />
+                  <rect x="24" y="8" width="8" height="8" fill="currentColor" />
+                  <rect x="8" y="24" width="8" height="8" fill="currentColor" />
+                  <rect
+                    x="24"
+                    y="24"
+                    width="8"
+                    height="8"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <h3 class="benefit-title">Secure Online Banking Platform</h3>
+              <p class="benefit-description">
+                Our online banking platform is built with multiple layers of
+                security to safeguard your information. We utilize
+                industry-standard encryption protocols to ensure that your data
+                remains confidential and protected during transmission.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="currentColor"
+                >
+                  <rect
+                    x="10"
+                    y="15"
+                    width="20"
+                    height="3"
+                    fill="currentColor"
+                  />
+                  <rect
+                    x="10"
+                    y="22"
+                    width="20"
+                    height="3"
+                    fill="currentColor"
+                  />
+                  <rect
+                    x="10"
+                    y="8"
+                    width="20"
+                    height="3"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <h3 class="benefit-title">Multi-Factor Authentication</h3>
+              <p class="benefit-description">
+                To enhance the security of your online banking experience, we
+                employ multi-factor authentication. This additional layer of
+                security requires you to provide multiple pieces of
+                identification, such as a password and a one-time verification
+                code, to access your account.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20 8l-2 2 2 2 2-2-2-2zm0 8l-4 4 4 4 4-4-4-4zm-8 8l-2 2 2 2 2-2-2-2zm16 0l-2 2 2 2 2-2-2-2z"
+                    fill="currentColor"
+                  />
+                  <circle cx="20" cy="20" r="3" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 class="benefit-title">Fraud Monitoring</h3>
+              <p class="benefit-description">
+                We have sophisticated fraud detection systems in place to
+                monitor your accounts for any suspicious activities. Our
+                dedicated team works around the clock to detect and prevent
+                unauthorized transactions, providing you with peace of mind.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="currentColor"
+                >
+                  <circle
+                    cx="20"
+                    cy="20"
+                    r="12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    fill="none"
+                  />
+                  <path
+                    d="M20 14v6l4 4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <h3 class="benefit-title">Secure Mobile Banking</h3>
+              <p class="benefit-description">
+                Our mobile banking app is designed with the same level of
+                security as our online banking platform. You can confidently
+                access your accounts, make transactions, and manage your
+                finances on the go, knowing that your information is protected.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section  -->
+    <section class="faq-section py-5">
+      <div class="container">
+        <h2 class="section-title mb-4">
+          <span class="text-accent">Frequently</span> Asked Questions
+        </h2>
+        <p class="section-description mb-5">
+          Still you have any questions? Contact our Team via
+          support@yourbank.com
+        </p>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="faq-card">
+              <h4 class="faq-question">
+                How do I open an account with YourBank?
+              </h4>
+              <p class="faq-answer">
+                Opening an account with YourBank is easy. Simply visit our
+                website and click on the "Open an Account" button. Follow the
+                prompts, provide the required information, and complete the
+                application process. If you have any questions or need
+                assistance, our customer support team is available to help.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="faq-card">
+              <h4 class="faq-question">
+                What documents do I need to provide to apply for a loan?
+              </h4>
+              <p class="faq-answer">
+                The documents required for a loan application may vary depending
+                on the type of loan you are applying for. Generally, you will
+                need to provide identification documents (such as a passport or
+                driver's license), proof of income (such as pay stubs or tax
+                returns), and information about the collateral (if applicable).
+                Our loan officers will guide you through the specific
+                requirements during the application process.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="faq-card">
+              <h4 class="faq-question">How can I access my accounts online?</h4>
+              <p class="faq-answer">
+                Accessing your accounts online is simple and secure. Visit our
+                website and click on the "Login" button. Enter your username and
+                password to access your accounts. If you haven't registered for
+                online banking, click on the "Enroll Now" button and follow the
+                registration process. If you need assistance, our customer
+                support team is available to guide you.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-12 col-lg-6">
+            <div class="faq-card">
+              <h4 class="faq-question">
+                Are my transactions and personal information secure?
+              </h4>
+              <p class="faq-answer">
+                At YourBank, we prioritize the security of your transactions and
+                personal information. We employ industry-leading encryption and
+                multi-factor authentication to ensure that your data is
+                protected. Additionally, we regularly update our security
+                measures to stay ahead of emerging threats. You can bank with
+                confidence knowing that we have robust security systems in
+                place.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button class="btn btn-outline-light">
+            Load All FAQ's
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              class="ms-2"
+            >
+              <path d="M8 12l-4-4h8l-4 4z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-12 d-flex justify-content-center mb-4">
+            <a class="navbar-brand mb-3 d-block" href="index.html">
+              <img
+                src="./assets/bank_app_logo.svg"
+                alt="YourBank"
+                class="logo-img"
+              />
+            </a>
+          </div>
+          <div class="col-lg-12">
+            <div class="row d-flex justify-content-center">
+              <div class="col-md-auto col-auto mb-3">
+                <a href="index.html" class="footer-link">Home</a>
+              </div>
+              <div class="col-md-auto col-auto mb-3">
+                <a href="careers.html" class="footer-link">Careers</a>
+              </div>
+              <div class="col-md-auto col-auto mb-3">
+                <a href="about.html" class="footer-link">About</a>
+              </div>
+              <div class="col-md-auto col-auto mb-3">
+                <a href="security.html" class="footer-link">Security</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row d-flex justify-content-center mb-4">
+          <div class="col-md-auto d-flex justify-content-center mb-3">
+            <div class="footer-contact">
+              <img
+                class="me-2"
+                src="./assets/mail_icon.png"
+                width="24px"
+                height="24px"
+                alt="mail icon"
+              />
+              hello@skillbridge.com
+            </div>
+          </div>
+          <div class="col-md-auto d-flex justify-content-center mb-3">
+            <div class="footer-contact">
+              <img
+                src="./assets/call_icon.png"
+                class="me-2"
+                width="24px"
+                height="24px"
+                alt="call icon"
+              />
+              +91 91813 23 2309
+            </div>
+          </div>
+          <div class="col-md-auto d-flex justify-content-center mb-3">
+            <div class="footer-contact">
+              <img
+                src="./assets/location_icon.png"
+                class="me-2"
+                width="24px"
+                height="24px"
+                alt="location icon icon"
+              />
+              Somewhere in the World
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="row align-items-center">
+          <div class="col-md-4 d-flex justify-content-center mb-3 mb-md-0">
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <img
+                  src="./assets/facebook_icon.png"
+                  width="24px"
+                  height="24px"
+                  alt="Facebook icon"
+                />
+              </a>
+              <a href="#" class="social-link">
+                <img
+                  src="./assets/twitter_icon.png"
+                  width="24px"
+                  height="24px"
+                  alt="Twitter icon"
+                />
+              </a>
+              <a href="#" class="social-link">
+                <img
+                  src="./assets/linkedin_icon.png"
+                  width="24px"
+                  height="24px"
+                  alt="Linkedin icon"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="col-md-4 text-center mb-3 mb-md-0">
+            <div class="footer-copyright">YourBank All Rights Reserved</div>
+          </div>
+          <div class="col-md-4 text-center text-md-end">
+            <a href="#" class="footer-link me-3">Privacy Policy</a>
+            <a href="#" class="footer-link ps-3 terms-service"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
